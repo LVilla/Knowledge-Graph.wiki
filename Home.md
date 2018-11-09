@@ -1,1 +1,2 @@
-Welcome to the Knowledge-Graph wiki!
+UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA
+
