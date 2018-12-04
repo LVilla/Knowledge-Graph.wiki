@@ -53,3 +53,4 @@ Pensemos, por ejemplo, en el caso de uso de la búsqueda de posibles candidatos 
 
 ## Bibliografía
 * Knowledge Graph: una nueva fuente de conocimiento. (2018). Retrieved from https://labs.beeva.com/knowledge-graph-una-nueva-fuente-de-conocimiento-ca645a77fd68
+* McCusker, J. (2018). What is a Knowledge Graph?. Retrieved from https://www.authorea.com/users/6341/articles/107281-what-is-a-knowledge-graph/_show_article
