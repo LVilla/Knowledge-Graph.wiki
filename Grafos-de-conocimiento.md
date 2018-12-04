@@ -51,5 +51,5 @@ Actualmente existen un gran número de fuentes Open Data con información de val
 
 Pensemos, por ejemplo, en el caso de uso de la búsqueda de posibles candidatos para una oferta de empleo. Tenemos una oferta de trabajo para el puesto ‘Técnico de innovación’ en la que se ha definido como requisito que se necesitan conocimientos del lenguaje de programación ‘node.js’. Por otro lado, tenemos un candidato con nombre ‘Laura’ que tiene conocimientos del lenguaje de programación ‘javascript’.
 
-**## Bibliografía**
+## Bibliografía
 * Knowledge Graph: una nueva fuente de conocimiento. (2018). Retrieved from https://labs.beeva.com/knowledge-graph-una-nueva-fuente-de-conocimiento-ca645a77fd68
